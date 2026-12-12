@@ -199,7 +199,9 @@
   "Supergirl|2026": [
     "Max"
   ],
-  "Batman Knightfall|2026": [],
+  "Batman Knightfall|2026": [
+    "Max"
+  ],
   "Natural Born Killers|1994": [],
   "The Indian Runner|1991": [],
   "Raising Arizona|1987": [],
@@ -242,5 +244,16 @@
   "The End of Oak Street|2026": [
     "Max"
   ],
-  "Kingdom of Heaven|2005": []
+  "Kingdom of Heaven|2005": [],
+  "Bottle Rocket|1996": [],
+  "The Green Knight|2021": [
+    "Hulu"
+  ],
+  "Poor Things|2023": [
+    "Hulu"
+  ],
+  "10 Things I Hate About You|1999": [
+    "Disney+",
+    "Hulu"
+  ]
 }
