@@ -130,7 +130,8 @@
   "Bullitt|1968": [],
   "Rainmaker|1997": [],
   "American Made|2017": [
-    "Max"
+    "Max",
+    "Peacock"
   ],
   "The Firm|1993": [],
   "The Hustler|1961": [],
@@ -148,7 +149,9 @@
   "Master and Commander|2003": [],
   "Half Nelson|2006": [],
   "We Live in Public|2009": [],
-  "The Game|1997": [],
+  "The Game|1997": [
+    "Netflix"
+  ],
   "Blue Valentine|2010": [],
   "The Notebook|2004": [],
   "Donnie Brasco|1997": [
@@ -162,7 +165,9 @@
   "Killers of the Flower Moon|2023": [],
   "Bronx Tale|1993": [],
   "28 Days Later|2002": [],
-  "The Jackal|1997": [],
+  "The Jackal|1997": [
+    "Peacock"
+  ],
   "Kiss Kiss Bang Bang|2005": [],
   "Adaptation|2002": [],
   "Man in the iron mask|1998": [],
@@ -179,9 +184,7 @@
     "Netflix"
   ],
   "Contact|1997": [],
-  "Girl with the dragon tattoo|2011": [
-    "Netflix"
-  ],
+  "Girl with the dragon tattoo|2011": [],
   "waiting for the barbarians|2020": [
     "Netflix"
   ],
@@ -220,9 +223,7 @@
   "The Invite|2026": [
     "Max"
   ],
-  "Interview with the Vampire|1994": [
-    "Max"
-  ],
+  "Interview with the Vampire|1994": [],
   "Straight Time|1978": [],
   "To Live and Die in L.A.|1985": [],
   "Collateral|2004": [],
@@ -244,9 +245,7 @@
   ],
   "Kingdom of Heaven|2005": [],
   "Bottle Rocket|1996": [],
-  "The Green Knight|2021": [
-    "Hulu"
-  ],
+  "The Green Knight|2021": [],
   "Poor Things|2023": [
     "Hulu"
   ],
@@ -260,11 +259,15 @@
   ],
   "Gone Baby Gone|2007": [],
   "Shadowlands|1993": [],
-  "My Cousin Vinny|1992": [],
+  "My Cousin Vinny|1992": [
+    "Hulu"
+  ],
   "Capote|2005": [],
   "Before Sunrise|1995": [],
   "Arbitrage|2012": [],
-  "Se7en|1995": [],
+  "Se7en|1995": [
+    "Netflix"
+  ],
   "Fargo|1996": [],
   "He's Just Not That Into You|2009": [],
   "Requiem for a Dream|2000": [
@@ -292,9 +295,7 @@
   ],
   "The Power of One|1992": [],
   "Weird Science|1985": [],
-  "The Last Samurai|2003": [
-    "Max"
-  ],
+  "The Last Samurai|2003": [],
   "Dirty Harry|1971": [
     "Max"
   ],
@@ -303,5 +304,52 @@
   "For a Few Dollars More|1965": [],
   "The Outlaw Josey Wales|1976": [],
   "Annihilation|2018": [],
-  "3:10 to Yuma|2007": []
+  "3:10 to Yuma|2007": [],
+  "Ray Gunn|2026": [
+    "Netflix"
+  ],
+  "A Man Called Otto|2022": [
+    "Hulu"
+  ],
+  "The King's Speech|2010": [],
+  "Stagecoach|1939": [
+    "Max"
+  ],
+  "Casablanca|1943": [
+    "Max"
+  ],
+  "Gone with the Wind|1939": [
+    "Max"
+  ],
+  "The Maltese Falcon|1941": [
+    "Max"
+  ],
+  "Citizen Kane|1941": [],
+  "A Streetcar Named Desire|1951": [
+    "Max"
+  ],
+  "Lawrence of Arabia|1962": [],
+  "Patton|1970": [],
+  "M*A*S*H|1970": [],
+  "25th Hour|2002": [],
+  "12 Angry Men|1957": [],
+  "Once Upon a Time in the West|1968": [],
+  "Paper Tiger|2026": [],
+  "Five Easy Pieces|1970": [],
+  "American Graffiti|1973": [],
+  "The Call of the Wild|2020": [
+    "Disney+",
+    "Hulu"
+  ],
+  "Presumed Innocent|1990": [],
+  "42|2013": [],
+  "Witness|1985": [],
+  "Frantic|1988": [],
+  "Patriot Games|1992": [],
+  "Clear and Present Danger|1994": [],
+  "The Hunt for Red October|1990": [],
+  "Deliverance|1972": [],
+  "Foxcatcher|2014": [
+    "Netflix"
+  ]
 }
